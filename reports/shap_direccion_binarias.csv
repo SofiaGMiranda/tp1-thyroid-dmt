@@ -1,0 +1,23 @@
+feature,SHAP medio si =1,SHAP medio si =0,% filas =1
+Gender_Male,-0.0003,0.0002,40.7333
+Family_History_Yes,0.3783,-0.1703,30.3
+Radiation_Exposure_Yes,0.4338,-0.0724,15.0333
+Iodine_Deficiency_Yes,0.3284,-0.1125,26.3333
+Smoking_Yes,0.0007,-0.0002,19.6333
+Obesity_Yes,0.0027,-0.0012,30.7667
+Diabetes_Yes,-0.0047,0.0012,19.5333
+Country_Brazil,0.0029,-0.0005,10.5
+Country_China,-0.0038,0.0008,14.9667
+Country_Germany,0.0045,-0.0002,5.4333
+Country_India,0.4452,-0.1138,20.0333
+Country_Japan,0.0,0.0,7.3667
+Country_Nigeria,-0.0002,0.0,14.5333
+Country_Russia,0.0061,-0.0009,10.4
+Country_South Korea,0.004,-0.0003,7.3667
+Country_UK,0.0003,-0.0,5.0
+Country_USA,0.0,0.0,4.4
+Ethnicity_African,0.2702,-0.067,20.2333
+Ethnicity_Asian,0.5037,-0.1745,23.8667
+Ethnicity_Caucasian,-0.0018,0.001,31.5667
+Ethnicity_Hispanic,-0.0,-0.0,15.1
+Ethnicity_Middle Eastern,-0.0052,0.0006,9.2333

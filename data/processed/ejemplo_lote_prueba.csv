@@ -1,0 +1,21 @@
+Patient_ID,Age,Gender,Country,Ethnicity,Family_History,Radiation_Exposure,Iodine_Deficiency,Smoking,Obesity,Diabetes,TSH_Level,T3_Level,T4_Level,Nodule_Size
+212385,35,Male,South Korea,Asian,No,No,No,Yes,Yes,No,5.25,3.43,8.24,2.17
+134780,28,Female,Japan,Middle Eastern,No,No,No,No,Yes,Yes,9.82,1.52,7.99,1.5
+75946,60,Male,India,African,Yes,Yes,No,Yes,No,No,7.18,2.56,11.58,3.66
+41424,52,Female,India,Asian,No,No,No,No,No,No,2.47,2.97,7.54,1.78
+72040,23,Female,Brazil,Asian,Yes,No,No,Yes,Yes,No,6.02,0.63,11.27,1.36
+179389,27,Male,Brazil,Caucasian,No,No,Yes,No,Yes,No,9.39,3.03,7.44,3.23
+69337,38,Female,USA,Asian,No,No,Yes,Yes,No,No,3.78,2.86,7.12,1.42
+50216,29,Female,India,Caucasian,No,Yes,Yes,No,Yes,Yes,7.37,2.6,6.12,3.36
+159438,64,Female,India,African,No,No,No,No,No,No,7.39,2.21,8.18,0.36
+42775,34,Male,Nigeria,Asian,Yes,No,No,Yes,No,Yes,9.96,3.06,7.9,2.02
+41818,56,Male,Brazil,Caucasian,No,No,No,No,No,No,5.42,1.21,7.44,3.84
+66883,28,Male,Nigeria,African,No,No,No,Yes,No,No,9.93,2.55,8.6,3.14
+44723,81,Male,Nigeria,African,Yes,No,No,No,No,No,7.61,1.65,11.95,4.13
+94620,89,Male,China,Hispanic,Yes,No,Yes,No,Yes,Yes,6.81,0.57,8.72,2.89
+133048,38,Male,Japan,Caucasian,No,No,Yes,Yes,Yes,No,0.72,1.82,8.7,3.61
+142080,21,Female,Germany,Middle Eastern,No,No,No,No,No,No,3.98,2.53,8.77,3.45
+200456,23,Female,India,Caucasian,No,No,Yes,No,No,No,1.24,3.28,5.86,4.38
+181954,85,Male,South Korea,Asian,Yes,No,No,No,Yes,No,2.57,2.39,7.72,4.97
+152927,88,Female,Russia,Asian,No,No,Yes,No,No,No,8.09,2.18,11.97,3.9
+161597,52,Female,Russia,African,No,No,Yes,No,Yes,No,3.6,2.97,6.96,1.5

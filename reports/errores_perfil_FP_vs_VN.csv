@@ -1,0 +1,31 @@
+variable,tipo,FP,VN,diferencia,unidad
+Thyroid_Cancer_Risk = High,categórica,100.0,0.0,100.0,p.p.
+Thyroid_Cancer_Risk = Low,categórica,0.0,59.6,-59.617,p.p.
+Thyroid_Cancer_Risk = Medium,categórica,0.0,40.4,-40.383,p.p.
+Family_History = Yes,categórica,61.7,24.2,37.508,p.p.
+Ethnicity = Asian,categórica,54.1,19.9,34.21,p.p.
+Country = India,categórica,45.2,16.3,28.84,p.p.
+Iodine_Deficiency = Yes,categórica,45.9,20.8,25.108,p.p.
+Ethnicity = Caucasian,categórica,10.0,33.3,-23.274,p.p.
+Radiation_Exposure = Yes,categórica,31.6,12.1,19.519,p.p.
+Ethnicity = Hispanic,categórica,4.9,16.8,-11.959,p.p.
+Ethnicity = African,categórica,28.1,19.0,9.109,p.p.
+Ethnicity = Middle Eastern,categórica,2.9,10.9,-8.086,p.p.
+Country = China,categórica,10.7,15.7,-5.061,p.p.
+Country = Russia,categórica,6.0,10.6,-4.629,p.p.
+Country = Nigeria,categórica,10.6,15.2,-4.562,p.p.
+Country = Brazil,categórica,7.2,10.6,-3.456,p.p.
+Country = Japan,categórica,5.2,8.2,-3.002,p.p.
+Country = South Korea,categórica,4.7,7.6,-2.913,p.p.
+Country = UK,categórica,2.7,5.2,-2.511,p.p.
+Gender = Female,categórica,61.4,59.4,1.975,p.p.
+Country = Germany,categórica,3.6,5.3,-1.704,p.p.
+Diabetes = Yes,categórica,19.0,20.1,-1.113,p.p.
+Country = USA,categórica,4.1,5.1,-1.003,p.p.
+Smoking = Yes,categórica,20.7,20.0,0.666,p.p.
+Obesity = Yes,categórica,30.8,30.3,0.571,p.p.
+Nodule_Size,numérica,2.562,2.499,0.044,SMD
+Age,numérica,52.754,51.956,0.037,SMD
+T3_Level,numérica,1.984,2.0,-0.019,SMD
+T4_Level,numérica,8.235,8.248,-0.006,SMD
+TSH_Level,numérica,5.034,5.025,0.003,SMD

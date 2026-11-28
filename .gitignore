@@ -3,3 +3,11 @@ __pycache__/
 .ipynb_checkpoints/
 *.pyc
 models/*.joblib
+# Artefactos necesarios para inferencia y para reproducir el análisis (livianos)
+!models/final_model.joblib
+!models/segmenter.joblib
+mlruns/
+mlflow.db
+
+# Predicciones de test: se regeneran con python -m src.finalize
+data/processed/predicciones_test.csv

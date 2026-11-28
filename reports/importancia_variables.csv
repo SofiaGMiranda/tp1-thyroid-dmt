@@ -1,0 +1,15 @@
+variable,SHAP medio |valor|,Permutation (caída PR-AUC),Permutation std,rank SHAP,rank Permutation
+Ethnicity,0.36376,0.17198,0.00679,1,1
+Family_History,0.23333,0.12492,0.00367,2,2
+Country,0.18567,0.08878,0.00335,3,3
+Iodine_Deficiency,0.16932,0.08191,0.00174,4,4
+Radiation_Exposure,0.12676,0.07149,0.00505,5,5
+Age,0.00558,0.00284,0.00165,6,6
+T4_Level,0.00493,-0.0037,0.00255,7,13
+T3_Level,0.00479,-0.00031,0.00147,8,9
+TSH_Level,0.00446,-0.00345,0.00218,9,12
+Nodule_Size,0.00413,-0.00511,0.00339,10,14
+Obesity,0.00205,-0.00123,0.00065,11,10
+Diabetes,0.00201,0.00072,0.00038,12,7
+Smoking,0.0005,-0.00146,0.00056,13,11
+Gender,0.00034,6e-05,0.00028,14,8

@@ -1,0 +1,32 @@
+{
+  "modelo": "HistGradientBoosting",
+  "clave": "hgb",
+  "umbral": 0.5,
+  "criterio_umbral": "centro de la meseta de la curva recall/precisión en validación; el umbral con recall >= 0.8 (0.153) se descartó porque marca ~68 % de pacientes con precisión ~0.27",
+  "coincidencia_con_regla_risk_high_test": 1.0,
+  "razon_seleccion": "Mejor CV PR-AUC: Random Forest (0.5016 ± 0.0051). Modelos dentro de 1 desvío: Random Forest, HistGradientBoosting. Se elige el más simple: HistGradientBoosting.",
+  "hiperparametros": {
+    "learning_rate": 0.019461242279797286,
+    "max_iter": 450,
+    "max_leaf_nodes": 21,
+    "min_samples_leaf": 129,
+    "l2_regularization": 0.7625698536568145,
+    "class_weight": null
+  },
+  "mlflow_run_id": "8edfb7666a9b41c0a3a67b515f4acf33",
+  "metricas_validacion": {
+    "Recall (Malignant)": 0.4531,
+    "Precision (Malignant)": 0.7005,
+    "F1 (Malignant)": 0.5503,
+    "Balanced Accuracy": 0.6972,
+    "Specificity": 0.9413,
+    "ROC-AUC": 0.7032,
+    "PR-AUC": 0.507
+  },
+  "metricas_test": {
+    "Recall (Malignant)": 0.4573,
+    "Precision (Malignant)": 0.7032,
+    "ROC-AUC": 0.7004,
+    "PR-AUC": 0.506
+  }
+}
